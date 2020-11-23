@@ -7,7 +7,8 @@ This section is a road map of how I'd like to implement a solution. I've broken 
 ## Goal #1
 Create tables in SQL to hold the information. This could be done in python or in the SQlite application. Haven't decided
 
-## Goal #2 Populate Tables with test Data. For the Sake of time trying to work out how I would take this from a spreadsheet such as a .csv file.
+## Goal #2 Populate Tables with test Data.
+For the Sake of time trying to work out how I would take this from a spreadsheet such as a .csv file.
 
 ## Goal#3 Create Python\SQL commands to do act as the Backend to the database. 
 -Create New Discs
