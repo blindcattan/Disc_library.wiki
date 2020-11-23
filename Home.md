@@ -9,4 +9,4 @@ Thats the goal of this Project. Is basically a way of me trying to get a bit mor
 
 The General Idea is that a Data base of media needs to be held to track the Location of Discs and Manage the Registration of Discs. In reality a Spread sheet and bit of Macro's would probably be a more efficient way to manage this but this for me is a learning Experiance 
 
-Goals of this Project will be captured here
+Goals of this Project will be captured [here](https://github.com/blindcattan/Disc_library/wiki/Project_Goals)
