@@ -6,7 +6,7 @@ This section is a road map of how I'd like to implement a solution. I've broken 
 
 ## Goal #1
 Create tables in SQL to hold the information. This could be done in python or in the SQlite application. Haven't decided
-
+Table_Desigin Started [here](https://github.com/blindcattan/Disc_library/wiki/Tables_Design)
 ## Goal #2 Populate Tables with test Data.
 For the Sake of time trying to work out how I would take this from a spreadsheet such as a .csv file.
 
