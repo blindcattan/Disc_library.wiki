@@ -1,4 +1,11 @@
 Table Design
+
+Relational Diagram
+Okay this looks not great, LibreDraw is no substitute for visio. or Access. OR MSPAINT
+
+![Rel_Diagram](https://www.dropbox.com/s/kfnqmu45b41txa1/Rel_DIagram.png?dl=0)
+
+
 ## Disks 
 * Active_Disk
 * Disk_ID PK
